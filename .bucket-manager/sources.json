@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "apps": {
+    "dida365": {
+      "source_type": "github",
+      "repo": "huxiaoning/scoop_bucket",
+      "branch": "master",
+      "path": "bucket/dida365.json",
+      "raw_url": "https://raw.githubusercontent.com/huxiaoning/scoop_bucket/master/bucket/dida365.json",
+      "imported_hash": "799997a3fb46e15db13c480bcdd64c72c7f6cb6ce0c0701788490655d49eb40a",
+      "imported_at": "2026-12-21T14:25:11Z",
+      "detached": false
+    },
+    "ztools_cc713": {
+      "source_type": "github",
+      "repo": "kkzzhizhou/scoop-apps",
+      "branch": "master",
+      "path": "bucket/ztools_cc713.json",
+      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/ztools_cc713.json",
+      "imported_hash": "aaf9ed64faac8cd925ea17f6eaa3c5f282b64a094451b5068ff491c0b2842900",
+      "imported_at": "2026-12-21T13:44:33Z",
+      "detached": false
+    }
+  }
+}
