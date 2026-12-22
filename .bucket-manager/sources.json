@@ -1,6 +1,16 @@
 {
   "version": 1,
   "apps": {
+    "WorkBuddy_maboloshi": {
+      "source_type": "github",
+      "repo": "kkzzhizhou/scoop-apps",
+      "branch": "master",
+      "path": "bucket/WorkBuddy_maboloshi.json",
+      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/WorkBuddy_maboloshi.json",
+      "imported_hash": "40a361588e9d926dee1b7f2f39a843ca59b36206316300d60a791e598389d36a",
+      "imported_at": "2026-12-22T08:31:50Z",
+      "detached": false
+    },
     "dida365": {
       "source_type": "github",
       "repo": "huxiaoning/scoop_bucket",
