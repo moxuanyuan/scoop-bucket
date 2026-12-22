@@ -11,6 +11,16 @@
       "imported_at": "2026-12-21T14:25:11Z",
       "detached": false
     },
+    "snowair": {
+      "source_type": "github",
+      "repo": "hbhghong/scoop-bucket",
+      "branch": "master",
+      "path": "bucket/snowair.json",
+      "raw_url": "https://raw.githubusercontent.com/hbhghong/scoop-bucket/master/bucket/snowair.json",
+      "imported_hash": "858925fa29d74e7b808df858cf753c0052aa3e2e614a65d45cc77d9a8826c006",
+      "imported_at": "2026-12-22T07:56:53Z",
+      "detached": false
+    },
     "ztools_cc713": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
