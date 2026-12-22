@@ -11,6 +11,16 @@
       "imported_at": "2026-12-22T08:31:50Z",
       "detached": false
     },
+    "arke_WinApps-share": {
+      "source_type": "github",
+      "repo": "kkzzhizhou/scoop-apps",
+      "branch": "master",
+      "path": "bucket/arke_WinApps-share.json",
+      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/arke_WinApps-share.json",
+      "imported_hash": "18a96d466a0d2267d8a5b27a08668e35b2043c37833351924eece6f65b21f4f4",
+      "imported_at": "2026-12-22T08:35:19Z",
+      "detached": false
+    },
     "dida365": {
       "source_type": "github",
       "repo": "huxiaoning/scoop_bucket",
