@@ -11,6 +11,16 @@
       "imported_at": "2026-12-24T15:31:31Z",
       "detached": false
     },
+    "JetBrainsMono-NF": {
+      "source_type": "github",
+      "repo": "matthewjberger/scoop-nerd-fonts",
+      "branch": "master",
+      "path": "bucket/JetBrainsMono-NF.json",
+      "raw_url": "https://raw.githubusercontent.com/matthewjberger/scoop-nerd-fonts/master/bucket/JetBrainsMono-NF.json",
+      "imported_hash": "dc1d27b6a545d252285190a353a31f99b2e90f49dad8b4485c70f58baa891f78",
+      "imported_at": "2026-12-24T15:33:09Z",
+      "detached": false
+    },
     "antigravity": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
