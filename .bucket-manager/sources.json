@@ -51,6 +51,16 @@
       "imported_at": "2026-12-22T07:56:53Z",
       "detached": false
     },
+    "wechat": {
+      "source_type": "github",
+      "repo": "ScoopInstaller/Extras",
+      "branch": "master",
+      "path": "bucket/wechat.json",
+      "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/wechat.json",
+      "imported_hash": "92fe8aa00e24c2327e7ff424e40042d1830c61e201c66ac7520c229eb669a63b",
+      "imported_at": "2026-12-24T14:46:30Z",
+      "detached": false
+    },
     "ztools": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
