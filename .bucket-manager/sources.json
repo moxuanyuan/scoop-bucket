@@ -1,24 +1,14 @@
 {
   "version": 1,
   "apps": {
-    "WorkBuddy_maboloshi": {
+    "arke": {
       "source_type": "github",
-      "repo": "kkzzhizhou/scoop-apps",
-      "branch": "master",
-      "path": "bucket/WorkBuddy_maboloshi.json",
-      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/WorkBuddy_maboloshi.json",
-      "imported_hash": "40a361588e9d926dee1b7f2f39a843ca59b36206316300d60a791e598389d36a",
-      "imported_at": "2026-12-22T08:31:50Z",
-      "detached": false
-    },
-    "arke_WinApps-share": {
-      "source_type": "github",
-      "repo": "kkzzhizhou/scoop-apps",
-      "branch": "master",
-      "path": "bucket/arke_WinApps-share.json",
-      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/arke_WinApps-share.json",
-      "imported_hash": "1c5b43a1d756630b969b0e313af358c24181c8000ea8a63624aa1efb9faa893e",
-      "imported_at": "2026-12-22T08:35:19Z",
+      "repo": "Koimsurai/scoop-bucket",
+      "branch": "main",
+      "path": "bucket/arke.json",
+      "raw_url": "https://raw.githubusercontent.com/Koimsurai/scoop-bucket/main/bucket/arke.json",
+      "imported_hash": "5f548f626061af55ea0ebd4402188555ff2ee80657f9feabb7eb2aabdbbdf109",
+      "imported_at": "2026-12-24T13:50:42Z",
       "detached": false
     },
     "dida365": {
@@ -41,14 +31,14 @@
       "imported_at": "2026-12-22T07:56:53Z",
       "detached": false
     },
-    "ztools_cc713": {
+    "ztools": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
       "branch": "master",
       "path": "bucket/ztools_cc713.json",
       "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/ztools_cc713.json",
       "imported_hash": "aaf9ed64faac8cd925ea17f6eaa3c5f282b64a094451b5068ff491c0b2842900",
-      "imported_at": "2026-12-21T13:44:33Z",
+      "imported_at": "2026-12-24T13:42:04Z",
       "detached": false
     }
   }
