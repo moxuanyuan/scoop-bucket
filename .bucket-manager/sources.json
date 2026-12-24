@@ -1,6 +1,16 @@
 {
   "version": 1,
   "apps": {
+    "Hack-NF": {
+      "source_type": "github",
+      "repo": "matthewjberger/scoop-nerd-fonts",
+      "branch": "master",
+      "path": "bucket/Hack-NF.json",
+      "raw_url": "https://raw.githubusercontent.com/matthewjberger/scoop-nerd-fonts/master/bucket/Hack-NF.json",
+      "imported_hash": "cd73b113762e2b3f5e5943acecc484d8793f49e8b56ed15afc42653b55269163",
+      "imported_at": "2026-12-24T15:31:31Z",
+      "detached": false
+    },
     "antigravity": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
