@@ -61,6 +61,16 @@
       "imported_at": "2026-12-25T07:59:03Z",
       "detached": false
     },
+    "codebuddyide-cn": {
+      "source_type": "github",
+      "repo": "cainiao1992/scoop-chenxf",
+      "branch": "main",
+      "path": "bucket/codebuddyide-cn.json",
+      "raw_url": "https://raw.githubusercontent.com/cainiao1992/scoop-chenxf/main/bucket/codebuddyide-cn.json",
+      "imported_hash": "c930354ad17641f87fac166cd45ba05464fc263d4409e83e83eb658e960d1620",
+      "imported_at": "2026-12-25T12:01:55Z",
+      "detached": false
+    },
     "contextmenumgr": {
       "source_type": "github",
       "repo": "yhweb/scoop-dsh",
