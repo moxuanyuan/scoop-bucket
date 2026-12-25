@@ -161,6 +161,16 @@
       "imported_at": "2026-12-25T07:11:45Z",
       "detached": false
     },
+    "scratch": {
+      "source_type": "github",
+      "repo": "ScoopInstaller/Extras",
+      "branch": "master",
+      "path": "bucket/scratch.json",
+      "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/scratch.json",
+      "imported_hash": "e9a390e337e20fcb7dc0fd2e4989e5fb81653b6a5613ab9187a7b9245f1147ea",
+      "imported_at": "2026-12-25T12:07:43Z",
+      "detached": false
+    },
     "snowair": {
       "source_type": "github",
       "repo": "hbhghong/scoop-bucket",
