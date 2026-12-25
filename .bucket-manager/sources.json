@@ -91,6 +91,16 @@
       "imported_at": "2026-12-25T06:55:09Z",
       "detached": false
     },
+    "rustyfiles": {
+      "source_type": "github",
+      "repo": "zchcc/scoop-bucket",
+      "branch": "master",
+      "path": "bucket/rustyfiles.json",
+      "raw_url": "https://raw.githubusercontent.com/zchcc/scoop-bucket/master/bucket/rustyfiles.json",
+      "imported_hash": "2bcc8bd9d6612f3b8a46e4b45c7be7347cb65b97f76612e17da2e50c9b9654f7",
+      "imported_at": "2026-12-25T07:11:45Z",
+      "detached": false
+    },
     "snowair": {
       "source_type": "github",
       "repo": "hbhghong/scoop-bucket",
