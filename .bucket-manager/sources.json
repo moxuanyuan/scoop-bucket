@@ -1,6 +1,16 @@
 {
   "version": 1,
   "apps": {
+    "BaiduNetdisk_dodorz": {
+      "source_type": "github",
+      "repo": "kkzzhizhou/scoop-apps",
+      "branch": "master",
+      "path": "bucket/BaiduNetdisk_dodorz.json",
+      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/BaiduNetdisk_dodorz.json",
+      "imported_hash": "670438f85a1fb9cb39ba2684cf22741b1446325cedcfd5cd01b6788b3564a668",
+      "imported_at": "2026-12-25T08:03:37Z",
+      "detached": false
+    },
     "Hack-NF": {
       "source_type": "github",
       "repo": "matthewjberger/scoop-nerd-fonts",
@@ -39,6 +49,16 @@
       "raw_url": "https://raw.githubusercontent.com/Koimsurai/scoop-bucket/main/bucket/arke.json",
       "imported_hash": "5f548f626061af55ea0ebd4402188555ff2ee80657f9feabb7eb2aabdbbdf109",
       "imported_at": "2026-12-24T13:50:42Z",
+      "detached": false
+    },
+    "autoruns": {
+      "source_type": "github",
+      "repo": "ScoopInstaller/Sysinternals",
+      "branch": "main",
+      "path": "bucket/autoruns.json",
+      "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Sysinternals/main/bucket/autoruns.json",
+      "imported_hash": "03115699d4b4e44c2dd620ca7bde3f28940f013a70689b6e225b8aec2815219f",
+      "imported_at": "2026-12-25T07:59:03Z",
       "detached": false
     },
     "contextmenumgr": {
