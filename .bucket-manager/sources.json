@@ -211,6 +211,16 @@
       "imported_at": "2026-12-24T14:46:30Z",
       "detached": false
     },
+    "winc": {
+      "source_type": "github",
+      "repo": "ScoopInstaller/Extras",
+      "branch": "master",
+      "path": "bucket/winc.json",
+      "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/winc.json",
+      "imported_hash": "2f1aaa77a0a6a4ade3795b94f7fca48b6d82af6102a0a2b6925db5a271649c90",
+      "imported_at": "2026-12-25T12:12:48Z",
+      "detached": false
+    },
     "windows11contextmenumanager": {
       "source_type": "github",
       "repo": "Youxikong/selfscoop",
