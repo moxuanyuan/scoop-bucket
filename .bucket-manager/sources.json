@@ -211,6 +211,16 @@
       "imported_at": "2026-12-25T12:16:35Z",
       "detached": false
     },
+    "tiez-clipboard": {
+      "source_type": "github",
+      "repo": "hushitong/SingoScoopBucket",
+      "branch": "main",
+      "path": "bucket/tiez-clipboard.json",
+      "raw_url": "https://raw.githubusercontent.com/hushitong/SingoScoopBucket/main/bucket/tiez-clipboard.json",
+      "imported_hash": "2a3292744e0d812fa49f01f8dd6f2a57786fddd3a6da08f056ba004e096b0b1e",
+      "imported_at": "2026-12-25T15:36:27Z",
+      "detached": false
+    },
     "turbo-browser": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
