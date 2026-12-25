@@ -181,6 +181,16 @@
       "imported_at": "2026-12-22T07:56:53Z",
       "detached": false
     },
+    "sophia-script": {
+      "source_type": "github",
+      "repo": "ScoopInstaller/Extras",
+      "branch": "master",
+      "path": "bucket/sophia-script.json",
+      "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/sophia-script.json",
+      "imported_hash": "b60894fc1e4b1ccd011c3d14d25bf70803594e6b72ae88b099ec63758cf338da",
+      "imported_at": "2026-12-25T12:16:35Z",
+      "detached": false
+    },
     "turbo-browser": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
