@@ -41,6 +41,16 @@
       "imported_at": "2026-12-24T13:50:42Z",
       "detached": false
     },
+    "contextmenumanagerplus": {
+      "source_type": "github",
+      "repo": "DoveBoy/Apps",
+      "branch": "master",
+      "path": "bucket/contextmenumanagerplus.json",
+      "raw_url": "https://raw.githubusercontent.com/DoveBoy/Apps/master/bucket/contextmenumanagerplus.json",
+      "imported_hash": "0cd2a59c7dab5ace89069bb8d487ad85d4c903be59c3ee65e35123401c81788e",
+      "imported_at": "2026-12-25T03:23:12Z",
+      "detached": false
+    },
     "dida365": {
       "source_type": "github",
       "repo": "huxiaoning/scoop_bucket",
@@ -57,7 +67,7 @@
       "branch": "master",
       "path": "bucket/motty.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/motty.json",
-      "imported_hash": "204e40dfc95065f3d7358f0fe3ba52d5d5456dd72a8cea4e4bfd83a791bbea11",
+      "imported_hash": "63016232cc6da93c2870b071b0831f31595a2217862e76f30f0af5e1aa3d52f9",
       "imported_at": "2026-12-24T14:01:32Z",
       "detached": false
     },
@@ -69,6 +79,16 @@
       "raw_url": "https://raw.githubusercontent.com/hbhghong/scoop-bucket/master/bucket/snowair.json",
       "imported_hash": "858925fa29d74e7b808df858cf753c0052aa3e2e614a65d45cc77d9a8826c006",
       "imported_at": "2026-12-22T07:56:53Z",
+      "detached": false
+    },
+    "turbo-browser": {
+      "source_type": "github",
+      "repo": "kkzzhizhou/scoop-apps",
+      "branch": "master",
+      "path": "bucket/turbo-browser.json",
+      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/turbo-browser.json",
+      "imported_hash": "1435b364c7854c9e6dc55b36927a1aecd5407339d292c1ca8aa572e20d46e14e",
+      "imported_at": "2026-12-25T03:17:03Z",
       "detached": false
     },
     "typetip": {
@@ -87,8 +107,18 @@
       "branch": "master",
       "path": "bucket/wechat.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/wechat.json",
-      "imported_hash": "92fe8aa00e24c2327e7ff424e40042d1830c61e201c66ac7520c229eb669a63b",
+      "imported_hash": "3f35b6497ebdbe99a7b09c4987b0f988b1037af7bf9b8b5fcb854098e4328b28",
       "imported_at": "2026-12-24T14:46:30Z",
+      "detached": false
+    },
+    "windows11contextmenumanager": {
+      "source_type": "github",
+      "repo": "Youxikong/selfscoop",
+      "branch": "master",
+      "path": "bucket/windows11contextmenumanager.json",
+      "raw_url": "https://raw.githubusercontent.com/Youxikong/selfscoop/master/bucket/windows11contextmenumanager.json",
+      "imported_hash": "a6605ce3cb62e9154a5f7f9e4153902b1c8ee82f856690baf6fd48df554cdf70",
+      "imported_at": "2026-12-25T03:24:55Z",
       "detached": false
     },
     "ztools": {
