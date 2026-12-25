@@ -111,6 +111,16 @@
       "imported_at": "2026-12-24T14:01:32Z",
       "detached": false
     },
+    "openscad": {
+      "source_type": "github",
+      "repo": "PizzaKirby/scoop_bucket",
+      "branch": "master",
+      "path": "bucket/openscad_latest.json",
+      "raw_url": "https://raw.githubusercontent.com/PizzaKirby/scoop_bucket/master/bucket/openscad_latest.json",
+      "imported_hash": "7b2d1b11f416c8d034956ff5998c90ef6bc59aabda8edf41ce2bd2ce2204b50b",
+      "imported_at": "2026-12-25T11:45:09Z",
+      "detached": false
+    },
     "rscoop": {
       "source_type": "github",
       "repo": "AmarBego/Rscoop",
