@@ -91,6 +91,16 @@
       "imported_at": "2026-12-25T06:44:25Z",
       "detached": false
     },
+    "crystaldiskinfo": {
+      "source_type": "github",
+      "repo": "ScoopInstaller/Extras",
+      "branch": "master",
+      "path": "bucket/crystaldiskinfo.json",
+      "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/crystaldiskinfo.json",
+      "imported_hash": "bfa0f45fe0c837ab09394d8651df03224e6fd34e6be7bf4401e40010a348f3c9",
+      "imported_at": "2026-12-25T12:18:09Z",
+      "detached": false
+    },
     "deepseek-harness": {
       "source_type": "github",
       "repo": "windedge/ladle-bucket",
