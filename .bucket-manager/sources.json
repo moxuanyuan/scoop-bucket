@@ -61,6 +61,16 @@
       "imported_at": "2026-12-21T14:25:11Z",
       "detached": false
     },
+    "ecopaste": {
+      "source_type": "github",
+      "repo": "lzwme/scoop-proxy-cn",
+      "branch": "sync",
+      "path": "bucket/ecopaste.json",
+      "raw_url": "https://raw.githubusercontent.com/lzwme/scoop-proxy-cn/sync/bucket/ecopaste.json",
+      "imported_hash": "40839be7b3675234d35345b1e9529cd1a7295da6b2b208469ba0238702d3b8c9",
+      "imported_at": "2026-12-25T06:52:13Z",
+      "detached": false
+    },
     "motty": {
       "source_type": "github",
       "repo": "ScoopInstaller/Extras",
@@ -69,6 +79,16 @@
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/motty.json",
       "imported_hash": "63016232cc6da93c2870b071b0831f31595a2217862e76f30f0af5e1aa3d52f9",
       "imported_at": "2026-12-24T14:01:32Z",
+      "detached": false
+    },
+    "rscoop": {
+      "source_type": "github",
+      "repo": "AmarBego/Rscoop",
+      "branch": "main",
+      "path": "bucket/rscoop.json",
+      "raw_url": "https://raw.githubusercontent.com/AmarBego/Rscoop/main/bucket/rscoop.json",
+      "imported_hash": "03198fabadd41d1413eb56b6679b1f02395b47c00d93140fb91d1ff35b27fd44",
+      "imported_at": "2026-12-25T06:55:09Z",
       "detached": false
     },
     "snowair": {
