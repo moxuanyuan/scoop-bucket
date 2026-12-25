@@ -221,6 +221,16 @@
       "imported_at": "2026-12-25T03:24:55Z",
       "detached": false
     },
+    "winhance": {
+      "source_type": "github",
+      "repo": "kkzzhizhou/scoop-apps",
+      "branch": "master",
+      "path": "bucket/winhance_Scoopforge.json",
+      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/winhance_Scoopforge.json",
+      "imported_hash": "429d3f177143f844b9a8abd12bfb237c82a8aa369a0ca82c2500626319fb117c",
+      "imported_at": "2026-12-25T12:12:15Z",
+      "detached": false
+    },
     "winshun": {
       "source_type": "github",
       "repo": "yanh0m/myscoop",
