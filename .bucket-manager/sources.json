@@ -71,6 +71,16 @@
       "imported_at": "2026-12-25T06:44:25Z",
       "detached": false
     },
+    "deepseek-harness": {
+      "source_type": "github",
+      "repo": "windedge/ladle-bucket",
+      "branch": "master",
+      "path": "bucket/deepseek-harness.json",
+      "raw_url": "https://raw.githubusercontent.com/windedge/ladle-bucket/master/bucket/deepseek-harness.json",
+      "imported_hash": "8259f2a6cb712b9511dfeb0bf0dce0afae0f2f57c1423fae5bcce67cf438fcf1",
+      "imported_at": "2026-12-25T09:45:55Z",
+      "detached": false
+    },
     "dida365": {
       "source_type": "github",
       "repo": "huxiaoning/scoop_bucket",
