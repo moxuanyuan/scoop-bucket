@@ -151,6 +151,16 @@
       "imported_at": "2026-12-25T03:24:55Z",
       "detached": false
     },
+    "winshun": {
+      "source_type": "github",
+      "repo": "yanh0m/myscoop",
+      "branch": "main",
+      "path": "bucket/winshun.json",
+      "raw_url": "https://raw.githubusercontent.com/yanh0m/myscoop/main/bucket/winshun.json",
+      "imported_hash": "5cc2ad5f5819dd090afd2df6f882cdf84b869481b6222f6437188fa2b233471b",
+      "imported_at": "2026-12-25T07:51:09Z",
+      "detached": false
+    },
     "ztools": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
