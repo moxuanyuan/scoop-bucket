@@ -1,6 +1,16 @@
 {
   "version": 1,
   "apps": {
+    "BaiduNetdisk": {
+      "source_type": "github",
+      "repo": "kkzzhizhou/scoop-apps",
+      "branch": "master",
+      "path": "bucket/BaiduNetdisk.json",
+      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/BaiduNetdisk.json",
+      "imported_hash": "cd5dc8254ede7a28509f53bcee0e6f5e24f9ff9561fb22cb710035837deac9c5",
+      "imported_at": "2026-12-25T12:02:59Z",
+      "detached": false
+    },
     "BaiduNetdisk_dodorz": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
