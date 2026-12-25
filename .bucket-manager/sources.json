@@ -41,14 +41,14 @@
       "imported_at": "2026-12-24T13:50:42Z",
       "detached": false
     },
-    "contextmenumanagerplus": {
+    "contextmenumgr": {
       "source_type": "github",
-      "repo": "DoveBoy/Apps",
-      "branch": "master",
-      "path": "bucket/contextmenumanagerplus.json",
-      "raw_url": "https://raw.githubusercontent.com/DoveBoy/Apps/master/bucket/contextmenumanagerplus.json",
-      "imported_hash": "0cd2a59c7dab5ace89069bb8d487ad85d4c903be59c3ee65e35123401c81788e",
-      "imported_at": "2026-12-25T03:23:12Z",
+      "repo": "yhweb/scoop-dsh",
+      "branch": "main",
+      "path": "bucket/contextmenumgr.json",
+      "raw_url": "https://raw.githubusercontent.com/yhweb/scoop-dsh/main/bucket/contextmenumgr.json",
+      "imported_hash": "a6399eb39eca203da513d52e8b2cef07a2c3d756deb497646e0b931a6107b6fc",
+      "imported_at": "2026-12-25T06:44:25Z",
       "detached": false
     },
     "dida365": {
