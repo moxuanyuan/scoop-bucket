@@ -71,6 +71,16 @@
       "imported_at": "2026-12-22T07:56:53Z",
       "detached": false
     },
+    "typetip": {
+      "source_type": "github",
+      "repo": "Lu-Jiejie/scope-bucket",
+      "branch": "master",
+      "path": "bucket/typetip.json",
+      "raw_url": "https://raw.githubusercontent.com/Lu-Jiejie/scope-bucket/master/bucket/typetip.json",
+      "imported_hash": "7cad1ba5e76362975389ec3cd97215c8f508d5abb8ae59f85c57ef0a04fbd58b",
+      "imported_at": "2026-12-25T02:12:38Z",
+      "detached": false
+    },
     "wechat": {
       "source_type": "github",
       "repo": "ScoopInstaller/Extras",
