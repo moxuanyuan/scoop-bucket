@@ -291,6 +291,16 @@
       "imported_at": "2026-12-25T12:12:15Z",
       "detached": false
     },
+    "winrust": {
+      "source_type": "github",
+      "repo": "yhweb/scoop-dsh",
+      "branch": "main",
+      "path": "bucket/winrust.json",
+      "raw_url": "https://raw.githubusercontent.com/yhweb/scoop-dsh/main/bucket/winrust.json",
+      "imported_hash": "7cf939c45583d886b8ae2ae79f0add0b29c42d8dc8c5a21b4ff7ef63f9ed6e28",
+      "imported_at": "2026-12-26T13:59:13Z",
+      "detached": false
+    },
     "winshun": {
       "source_type": "github",
       "repo": "yanh0m/myscoop",
