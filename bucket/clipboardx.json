@@ -1,8 +1,51 @@
 {
-  "version": "0.1.0",
-  "description": "",
-  "homepage": "https://example.com",
-  "license": "MIT",
-  "url": "https://example.com/app-0.1.0.zip",
-  "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "version": "0.8.24",
+    "description": "Fast, 100% offline, encrypted clipboard manager & account vault built with Rust + GPUI",
+    "homepage": "https://clipboardx.pages.dev",
+    "license": "MIT",
+    "notes": [
+        "Portable mode is enabled by a 'clipboardx.portable' marker beside the exe, so history, vault and settings go to the persisted 'data' directory (~/scoop/persist/clipboardx/data) and survive upgrades.",
+        "Data in %LOCALAPPDATA%\\ClipboardX from the installer or the plain zip is NOT migrated automatically; copy it over, or set CLIPBOARDX_DATA_DIR (higher priority than the marker).",
+        "Use 'scoop update clipboardx' instead of the in-app self-updater, which can replace the exe inside Scoop's version directory.",
+        "Uninstall keeps persisted data; 'scoop uninstall clipboardx -p' purges it."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/GXSZone/ClipboardX/releases/download/v0.8.24/clipboardx-windows-x86_64-portable.zip",
+            "hash": "311e74492c652b1a4098723f6adcaa036d3ed2ea881edd9445e8e828d58e53de"
+        }
+    },
+    "pre_install": [
+        "New-Item -ItemType File -Force -Path \"$dir\\clipboardx.portable\" | Out-Null",
+        "New-Item -ItemType Directory -Force -Path \"$dir\\data\" | Out-Null"
+    ],
+    "bin": [
+        [
+            "ClipboardX.exe",
+            "clipboardx"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "ClipboardX.exe",
+            "ClipboardX"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/GXSZone/ClipboardX",
+        "regex": "^v(?<version>[\\d.]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/GXSZone/ClipboardX/releases/download/v$version/clipboardx-windows-x86_64-portable.zip"
+            }
+        },
+        "hash": {
+            "mode": "extract",
+            "url": "https://github.com/GXSZone/ClipboardX/releases/download/v$version/SHA256SUMS.txt",
+            "find": "([a-f0-9]{64})\\s+clipboardx-windows-x86_64-portable\\.zip"
+        }
+    }
 }
