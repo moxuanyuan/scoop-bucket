@@ -151,6 +151,16 @@
       "imported_at": "2026-12-26T12:53:44Z",
       "detached": false
     },
+    "mindwtr": {
+      "source_type": "github",
+      "repo": "ScoopInstaller/Extras",
+      "branch": "master",
+      "path": "bucket/mindwtr.json",
+      "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/mindwtr.json",
+      "imported_hash": "3f34e9e725f4196c73995ecc3dcdd8a86c9fa32302e9b51d07cd90db91120006",
+      "imported_at": "2026-12-26T16:43:47Z",
+      "detached": false
+    },
     "motty": {
       "source_type": "github",
       "repo": "ScoopInstaller/Extras",
