@@ -131,6 +131,16 @@
       "imported_at": "2026-12-25T06:52:13Z",
       "detached": false
     },
+    "kelivo": {
+      "source_type": "github",
+      "repo": "ScoopInstaller/Extras",
+      "branch": "master",
+      "path": "bucket/kelivo.json",
+      "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/kelivo.json",
+      "imported_hash": "9c1615a5a18748823204f127c4d6c49051c21fec035e2db6aec3a194f46b3464",
+      "imported_at": "2026-12-26T12:53:44Z",
+      "detached": false
+    },
     "motty": {
       "source_type": "github",
       "repo": "ScoopInstaller/Extras",
