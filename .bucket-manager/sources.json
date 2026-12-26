@@ -221,6 +221,16 @@
       "imported_at": "2026-12-25T12:16:35Z",
       "detached": false
     },
+    "tools3000": {
+      "source_type": "github",
+      "repo": "yuan278501381/Tools3000",
+      "branch": "main",
+      "path": "bucket/tools3000.json",
+      "raw_url": "https://raw.githubusercontent.com/yuan278501381/Tools3000/main/bucket/tools3000.json",
+      "imported_hash": "7fe695e48da2b7a3134a48580327799fce47c35f9c4077b79b03ac266685668a",
+      "imported_at": "2026-12-26T13:25:44Z",
+      "detached": false
+    },
     "turbo-browser": {
       "source_type": "github",
       "repo": "kkzzhizhou/scoop-apps",
