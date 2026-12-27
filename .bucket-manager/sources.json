@@ -47,7 +47,7 @@
       "branch": "main",
       "path": "bucket/arke.json",
       "raw_url": "https://raw.githubusercontent.com/Koimsurai/scoop-bucket/main/bucket/arke.json",
-      "imported_hash": "5f548f626061af55ea0ebd4402188555ff2ee80657f9feabb7eb2aabdbbdf109",
+      "imported_hash": "7c152fecf4edd93258cd967d33fca7f0d53bc46a71cc5e655f77779347351fea",
       "imported_at": "2026-12-24T13:50:42Z",
       "detached": false
     },
@@ -117,7 +117,7 @@
       "branch": "master",
       "path": "bucket/deepseek-harness.json",
       "raw_url": "https://raw.githubusercontent.com/windedge/ladle-bucket/master/bucket/deepseek-harness.json",
-      "imported_hash": "8259f2a6cb712b9511dfeb0bf0dce0afae0f2f57c1423fae5bcce67cf438fcf1",
+      "imported_hash": "77694169edbba82f5bb4d8abe354e141efbaa75ae454e17ac05f509c16086cb4",
       "imported_at": "2026-12-25T09:45:55Z",
       "detached": false
     },
@@ -257,7 +257,7 @@
       "branch": "main",
       "path": "bucket/tools3000.json",
       "raw_url": "https://raw.githubusercontent.com/yuan278501381/Tools3000/main/bucket/tools3000.json",
-      "imported_hash": "7fe695e48da2b7a3134a48580327799fce47c35f9c4077b79b03ac266685668a",
+      "imported_hash": "24cc1e04d0d56439f8f47f0bc4ddf5a3dcb6e133f1201c61ff3234c051f8f5b5",
       "imported_at": "2026-12-26T13:25:44Z",
       "detached": false
     },
@@ -297,7 +297,7 @@
       "branch": "master",
       "path": "bucket/winc.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/winc.json",
-      "imported_hash": "2f1aaa77a0a6a4ade3795b94f7fca48b6d82af6102a0a2b6925db5a271649c90",
+      "imported_hash": "e86f7f9a1220f012d82387c415241cbe8ef91c51ce66796811b4d5cc29410379",
       "imported_at": "2026-12-25T12:12:48Z",
       "detached": false
     },
@@ -337,7 +337,7 @@
       "branch": "main",
       "path": "bucket/winshun.json",
       "raw_url": "https://raw.githubusercontent.com/yanh0m/myscoop/main/bucket/winshun.json",
-      "imported_hash": "dfaad2c4cb51b0dd17644adb9342231317fcb960b356bf9400fe4307f517f586",
+      "imported_hash": "bb6fc84c69356a6e696bc77f5ea88ec31c69455397d730a84487f5b3381b7f66",
       "imported_at": "2026-12-25T07:51:09Z",
       "detached": false
     },
