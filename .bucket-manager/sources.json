@@ -191,6 +191,16 @@
       "imported_at": "2026-12-25T11:45:09Z",
       "detached": false
     },
+    "quiet-md": {
+      "source_type": "github",
+      "repo": "nonlog/scoop-www",
+      "branch": "master",
+      "path": "bucket/quiet-md.json",
+      "raw_url": "https://raw.githubusercontent.com/nonlog/scoop-www/master/bucket/quiet-md.json",
+      "imported_hash": "9237928b169a6f41378cc5198f41e711a46caffd18dd1dbadf0fb305f5c6e6c6",
+      "imported_at": "2026-12-27T03:03:59Z",
+      "detached": false
+    },
     "rscoop": {
       "source_type": "github",
       "repo": "AmarBego/Rscoop",
