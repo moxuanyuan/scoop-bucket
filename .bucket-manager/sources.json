@@ -137,7 +137,7 @@
       "branch": "sync",
       "path": "bucket/ecopaste.json",
       "raw_url": "https://raw.githubusercontent.com/lzwme/scoop-proxy-cn/sync/bucket/ecopaste.json",
-      "imported_hash": "40839be7b3675234d35345b1e9529cd1a7295da6b2b208469ba0238702d3b8c9",
+      "imported_hash": "f95002fdeb82620ffbd041c23f6384e21cb35525d5341229c81c9c91c5ef30f4",
       "imported_at": "2026-12-25T06:52:13Z",
       "detached": false
     },
