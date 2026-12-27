@@ -1,12 +1,4 @@
 {
-  "version": "0.1.0",
-  "description": "",
-  "homepage": "https://example.com",
-  "license": "MIT",
-  "url": "https://example.com/app-0.1.0.zip",
-  "hash": "0000000000000000000000000000000000000000000000000000000000000000"
-}
-{
     "version": "0.4.2",
     "description": "An open-source, local-first alternative to Microsoft To Do - one-click migration, desktop & mobile WebDAV sync, and AI agent (MCP/CLI) integration.",
     "homepage": "https://lei-ctyh.github.io/MacroHardTodo/",
