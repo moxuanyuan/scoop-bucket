@@ -127,7 +127,7 @@
       "branch": "master",
       "path": "bucket/dida365.json",
       "raw_url": "https://raw.githubusercontent.com/huxiaoning/scoop_bucket/master/bucket/dida365.json",
-      "imported_hash": "32434555c8d82af1dc40d6baece4bf8403def6ef691a54d800d259f31154eb77",
+      "imported_hash": "799997a3fb46e15db13c480bcdd64c72c7f6cb6ce0c0701788490655d49eb40a",
       "imported_at": "2026-12-21T14:25:11Z",
       "detached": false
     },
@@ -167,7 +167,7 @@
       "branch": "master",
       "path": "bucket/motty.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/motty.json",
-      "imported_hash": "43d0516bf059105e4e1a835b60c9aa470444af6a45e4d3de9552668215d3841b",
+      "imported_hash": "787f022db36c82ec55b4a8e15df770f1dbc3ec5290d0ddc7d8aef5034cad5ae1",
       "imported_at": "2026-12-24T14:01:32Z",
       "detached": false
     },
@@ -307,7 +307,7 @@
       "branch": "master",
       "path": "bucket/winc.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/winc.json",
-      "imported_hash": "e86f7f9a1220f012d82387c415241cbe8ef91c51ce66796811b4d5cc29410379",
+      "imported_hash": "3c2f48f5d21c8262397909f0fdedc17489201ff3e57572e18b94602a5a06d7f5",
       "imported_at": "2026-12-25T12:12:48Z",
       "detached": false
     },
@@ -347,7 +347,7 @@
       "branch": "main",
       "path": "bucket/winshun.json",
       "raw_url": "https://raw.githubusercontent.com/yanh0m/myscoop/main/bucket/winshun.json",
-      "imported_hash": "bb6fc84c69356a6e696bc77f5ea88ec31c69455397d730a84487f5b3381b7f66",
+      "imported_hash": "adf196993fca7ba1efe556f9e845509531e56db4740ac4cba702cadc45a8d8c2",
       "imported_at": "2026-12-25T07:51:09Z",
       "detached": false
     },
