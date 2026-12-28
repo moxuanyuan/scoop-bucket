@@ -47,7 +47,7 @@
       "branch": "master",
       "path": "bucket/argus_WinApps-share.json",
       "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/argus_WinApps-share.json",
-      "imported_hash": "42c2b75e616662853c26515f1edac5388231b7fe4f6036f0126d89e1a7026a15",
+      "imported_hash": "7573561a4e03a3a0e0e0a4819e2af6193daff21b7fe133ea973d8533797caf18",
       "imported_at": "2026-12-28T02:17:39Z",
       "detached": false
     },
@@ -57,7 +57,7 @@
       "branch": "main",
       "path": "bucket/arke.json",
       "raw_url": "https://raw.githubusercontent.com/Koimsurai/scoop-bucket/main/bucket/arke.json",
-      "imported_hash": "7c152fecf4edd93258cd967d33fca7f0d53bc46a71cc5e655f77779347351fea",
+      "imported_hash": "d49caf001de5c0a281cefeaa6bec88aa99e82a0bac72800f2663a1f4c29d9232",
       "imported_at": "2026-12-24T13:50:42Z",
       "detached": false
     },
@@ -137,7 +137,7 @@
       "branch": "master",
       "path": "bucket/dida365.json",
       "raw_url": "https://raw.githubusercontent.com/huxiaoning/scoop_bucket/master/bucket/dida365.json",
-      "imported_hash": "799997a3fb46e15db13c480bcdd64c72c7f6cb6ce0c0701788490655d49eb40a",
+      "imported_hash": "1d70a0294037c8db9d2f0bd9f6a5461a08160b3e8e6169ccbb7039100f09886a",
       "imported_at": "2026-12-21T14:25:11Z",
       "detached": false
     },
@@ -157,7 +157,7 @@
       "branch": "master",
       "path": "bucket/kelivo.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/kelivo.json",
-      "imported_hash": "9c1615a5a18748823204f127c4d6c49051c21fec035e2db6aec3a194f46b3464",
+      "imported_hash": "eceab11a5e5ce11b7b0514c8084e2a1d8ff613de4514264d1146a9ae7cc928f7",
       "imported_at": "2026-12-26T12:53:44Z",
       "detached": false
     },
@@ -177,7 +177,7 @@
       "branch": "master",
       "path": "bucket/motty.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/motty.json",
-      "imported_hash": "787f022db36c82ec55b4a8e15df770f1dbc3ec5290d0ddc7d8aef5034cad5ae1",
+      "imported_hash": "c8991fadad49c81fbb4ca79f458df0a8555c31126362b9c5643205a4ff02a49c",
       "imported_at": "2026-12-24T14:01:32Z",
       "detached": false
     },
@@ -207,7 +207,7 @@
       "branch": "master",
       "path": "bucket/quiet-md.json",
       "raw_url": "https://raw.githubusercontent.com/nonlog/scoop-www/master/bucket/quiet-md.json",
-      "imported_hash": "9237928b169a6f41378cc5198f41e711a46caffd18dd1dbadf0fb305f5c6e6c6",
+      "imported_hash": "49fb67acc860b9bbdd7275b7617f038edffa9bd33a5be31e464ab48b5b83c45d",
       "imported_at": "2026-12-27T03:03:59Z",
       "detached": false
     },
@@ -357,7 +357,7 @@
       "branch": "main",
       "path": "bucket/winshun.json",
       "raw_url": "https://raw.githubusercontent.com/yanh0m/myscoop/main/bucket/winshun.json",
-      "imported_hash": "adf196993fca7ba1efe556f9e845509531e56db4740ac4cba702cadc45a8d8c2",
+      "imported_hash": "cee4de27ca4b6f52467c11050ae0192aacea87543460fded70abd4dd86c03325",
       "imported_at": "2026-12-25T07:51:09Z",
       "detached": false
     },
