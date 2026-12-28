@@ -41,6 +41,16 @@
       "imported_at": "2026-12-24T14:02:20Z",
       "detached": false
     },
+    "argus_WinApps-share": {
+      "source_type": "github",
+      "repo": "kkzzhizhou/scoop-apps",
+      "branch": "master",
+      "path": "bucket/argus_WinApps-share.json",
+      "raw_url": "https://raw.githubusercontent.com/kkzzhizhou/scoop-apps/master/bucket/argus_WinApps-share.json",
+      "imported_hash": "42c2b75e616662853c26515f1edac5388231b7fe4f6036f0126d89e1a7026a15",
+      "imported_at": "2026-12-28T02:17:39Z",
+      "detached": false
+    },
     "arke": {
       "source_type": "github",
       "repo": "Koimsurai/scoop-bucket",
