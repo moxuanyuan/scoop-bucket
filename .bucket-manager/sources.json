@@ -137,7 +137,7 @@
       "branch": "master",
       "path": "bucket/dida365.json",
       "raw_url": "https://raw.githubusercontent.com/huxiaoning/scoop_bucket/master/bucket/dida365.json",
-      "imported_hash": "1d70a0294037c8db9d2f0bd9f6a5461a08160b3e8e6169ccbb7039100f09886a",
+      "imported_hash": "dd8e9dee84a6a31d5adcba9b922bb3a6516eef528a6acde489bf3bbfd54dfe10",
       "imported_at": "2026-12-21T14:25:11Z",
       "detached": false
     },
@@ -227,7 +227,7 @@
       "branch": "master",
       "path": "bucket/rustyfiles.json",
       "raw_url": "https://raw.githubusercontent.com/zchcc/scoop-bucket/master/bucket/rustyfiles.json",
-      "imported_hash": "2bcc8bd9d6612f3b8a46e4b45c7be7347cb65b97f76612e17da2e50c9b9654f7",
+      "imported_hash": "7f22f3ceda8ebad6ef97e67f93468f9df559f001c6125a5b0dcc126880c5ed9e",
       "imported_at": "2026-12-25T07:11:45Z",
       "detached": false
     },
@@ -357,7 +357,7 @@
       "branch": "main",
       "path": "bucket/winshun.json",
       "raw_url": "https://raw.githubusercontent.com/yanh0m/myscoop/main/bucket/winshun.json",
-      "imported_hash": "cee4de27ca4b6f52467c11050ae0192aacea87543460fded70abd4dd86c03325",
+      "imported_hash": "191e3b8679933c3dc4d9a72529fd04d34a6f9424b61434828358e930d0d3f133",
       "imported_at": "2026-12-25T07:51:09Z",
       "detached": false
     },
