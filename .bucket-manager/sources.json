@@ -147,7 +147,7 @@
       "branch": "sync",
       "path": "bucket/ecopaste.json",
       "raw_url": "https://raw.githubusercontent.com/lzwme/scoop-proxy-cn/sync/bucket/ecopaste.json",
-      "imported_hash": "f95002fdeb82620ffbd041c23f6384e21cb35525d5341229c81c9c91c5ef30f4",
+      "imported_hash": "550c13632a685f8834c1dd782027311d852d0894498a544bbff04a2527fa4c41",
       "imported_at": "2026-12-25T06:52:13Z",
       "detached": false
     },
@@ -257,7 +257,7 @@
       "branch": "master",
       "path": "bucket/snowair.json",
       "raw_url": "https://raw.githubusercontent.com/hbhghong/scoop-bucket/master/bucket/snowair.json",
-      "imported_hash": "858925fa29d74e7b808df858cf753c0052aa3e2e614a65d45cc77d9a8826c006",
+      "imported_hash": "43d69d15e74f9fb1732930d06fe5e12c498118d837f5c4b63a0338daeac2bf38",
       "imported_at": "2026-12-22T07:56:53Z",
       "detached": false
     },
