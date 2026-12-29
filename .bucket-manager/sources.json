@@ -177,7 +177,7 @@
       "branch": "master",
       "path": "bucket/motty.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/motty.json",
-      "imported_hash": "c8991fadad49c81fbb4ca79f458df0a8555c31126362b9c5643205a4ff02a49c",
+      "imported_hash": "79890a308748a3cfd1630f1b35c0db71db7f6a0cf5288e93d8186c39526f2017",
       "imported_at": "2026-12-24T14:01:32Z",
       "detached": false
     },
@@ -207,7 +207,7 @@
       "branch": "master",
       "path": "bucket/quiet-md.json",
       "raw_url": "https://raw.githubusercontent.com/nonlog/scoop-www/master/bucket/quiet-md.json",
-      "imported_hash": "49fb67acc860b9bbdd7275b7617f038edffa9bd33a5be31e464ab48b5b83c45d",
+      "imported_hash": "621513a6de5ba8ebff452965ef42da217cd152398e6a4438b9911b9d5c2bcf6f",
       "imported_at": "2026-12-27T03:03:59Z",
       "detached": false
     },
@@ -307,7 +307,7 @@
       "branch": "master",
       "path": "bucket/wechat.json",
       "raw_url": "https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/wechat.json",
-      "imported_hash": "3f35b6497ebdbe99a7b09c4987b0f988b1037af7bf9b8b5fcb854098e4328b28",
+      "imported_hash": "e4c52bc0116d04ab74c9a74e6dc0c74b16800a6048cfef7563ed155f9a26bd64",
       "imported_at": "2026-12-24T14:46:30Z",
       "detached": false
     },
@@ -357,7 +357,7 @@
       "branch": "main",
       "path": "bucket/winshun.json",
       "raw_url": "https://raw.githubusercontent.com/yanh0m/myscoop/main/bucket/winshun.json",
-      "imported_hash": "191e3b8679933c3dc4d9a72529fd04d34a6f9424b61434828358e930d0d3f133",
+      "imported_hash": "192de21f6d8e4d0eefade87c9a1b2de7d727a7d2e285ea1d0f69f6c4e573a92b",
       "imported_at": "2026-12-25T07:51:09Z",
       "detached": false
     },
